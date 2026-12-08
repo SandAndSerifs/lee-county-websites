@@ -225,20 +225,38 @@ AREAS = [
         "place": "Sanibel, FL",
         "hue": 45,
         "blurb": "Island rentals, tours, dining and shops",
-        "seo_title": "Sanibel Island Web Design for Small Businesses",
-        "description": "Web design for Sanibel, FL small businesses: websites from $500 for rentals, tours, restaurants and shops, built for visitors planning a trip.",
+        "seo_title": "Sanibel Island Web Design & Development for Small Businesses",
+        "description": "Web design and development for Sanibel, FL small businesses: fixed-price websites from $500 for rentals, tours, restaurants, shops and island home services, built for visitors planning a trip.",
         "h1": "Web design for small businesses on Sanibel Island",
         "lede": "Most of a Sanibel business's customers make up their mind before they cross the causeway. Your website is where they decide, often months ahead and on a phone in another state.",
-        "answer": "Lee County Websites makes fixed-price websites for local businesses on Sanibel Island, Florida, including vacation rentals, tours, restaurants and shops. A one-page site is $500 and a five-page site is $1,500, with the price set before any work begins. Each one is built for visitors planning a trip: clear availability, prices, directions and booking, fast on a phone.",
+        "answer": "Lee County Websites designs and builds fixed-price websites for local businesses on Sanibel Island, Florida, including vacation rentals, tours, restaurants, shops and the services that look after island homes. A one-page site is $500 and a five-page site is $1,500, with the price set before any work begins. Each one is built for visitors planning a trip: clear availability, prices, directions and booking, fast on a phone.",
         "sections": [
             ("Selling to people who aren't here yet", """
 <p>Sanibel is known for shelling, beaches and the J.N. \"Ding\" Darling National Wildlife Refuge, and the people who come for those things plan carefully. They compare rentals, tours and places to eat from home. The questions they ask are practical: is it open, what does it cost, how do I book, and how far is it from where I'm staying. A site that answers those quickly gets the booking.</p>
+<p>Many of those visitors come back year after year, and they search again each time. A site that's easy to find and still looks current is how a returning guest finds you again, instead of whoever ranks first that week.</p>
+"""),
+            ("An island of independents", """
+<p>Sanibel became a city in 1974, largely to control how the island grows. It has about 6,400 year-round residents, more than half the island is wildlife refuge, and the city has not allowed new chain fast-food restaurants since 1996. Almost every business on the island is an independent one.</p>
+<p>That's good news and a challenge. You aren't up against a national brand with a huge marketing budget, but you are up against dozens of other independent rentals, cafes and tour outfits that all look similar from the causeway. Your website is where you get to show what makes yours different: the view, the menu, the guide who has been on these waters for years.</p>
+"""),
+            ("Describe where you are the way visitors do", """
+<p>Visitors don't think in street addresses. They think \"near the lighthouse\", \"on Periwinkle Way\", \"by Bowman's Beach\" or \"on the way to Ding Darling\". Plenty of them get around by bike on the island's shared-use paths, so \"a five-minute ride from the Periwinkle Way shops\" means more to them than a suite number. Use those landmarks on your site and on your Google Business Profile, and add a simple map link.</p>
 """),
             ("Show that you're open", """
-<p>Since Hurricane Ian in 2022, many island businesses have rebuilt, reopened or moved. Visitors still wonder what's open. A clear \"open daily\" line with current hours, recent photos and an updated Google Business Profile removes that doubt, and it's worth checking every season. A <a href="/services/website-care-plans/">website care plan</a> can handle that check for you.</p>
+<p>Hurricane Ian partly collapsed the Sanibel Causeway in 2022 and cut off road access to the island for weeks, and Hurricane Milton followed in 2024. Many island businesses have rebuilt, reopened or moved since, and visitors still wonder what's open. A clear \"open daily\" line with current hours, recent photos and an updated Google Business Profile removes that doubt, and it's worth checking every season. A <a href="/services/website-care-plans/">website care plan</a> can handle that check for you.</p>
+"""),
+            ("Sanibel, Sanibel Island or Sanibel and Captiva? Name them all", """
+<p>People search for the same place in different ways: \"Sanibel\", \"Sanibel Island\", \"Sanibel and Captiva\", and sometimes just \"Fort Myers\" because that's the airport they flew into. If you also serve guests on <a href="/areas/captiva-fl/">Captiva</a> or customers back on the mainland in <a href="/areas/fort-myers-fl/">Fort Myers</a>, say so on the page. Matching that wording on your Google Business Profile is a big part of <a href="/services/local-seo/">local SEO in Lee County</a>.</p>
+"""),
+            ("Island homes need looking after too", """
+<p>Plenty of Sanibel homes are second homes, empty for part of the year. That keeps pool services, landscapers, cleaners, home watch companies and contractors busy, and their customers are often hiring from up north. Those owners want to see who you are, which parts of the island you cover, how you report back while they're away, and how to reach you. A clear site answers that before they pick up the phone.</p>
 """),
             ("What that could look like", """
 <p>Consider a beach cottage rental near the lighthouse end of the island. The site would lead with photos, the number of guests and bedrooms, rates by season and an availability calendar or booking link. A short local guide covers parking, bikes and the best shelling times, which also gives Google more reasons to show the page.</p>
+<p>Or picture a kayak and shelling tour business working the back bays. Its home page would show trip times and prices up front, explain what to bring and where to meet, and offer online booking. A page on tides and seasons would answer the questions guests always ask, and the Google Business Profile would carry the same times and the same booking link.</p>
+"""),
+            ("How a Sanibel project works", """
+<p>It starts with a free 20-minute video call about your business. You get one written price, then follow the build on a private preview link. I design every site in Figma and write it by hand, so there's no page builder to keep patched. Rental calendars and booking tools usually connect with a link or a small widget. After launch, a <a href="/services/website-care-plans/">website care plan</a> can keep rates, hours and photos current through the season. Prices are all on the <a href="/pricing/">pricing page</a>.</p>
 """),
         ],
         "checklist": [
@@ -247,14 +265,18 @@ AREAS = [
             "Booking or availability on the first screen",
             "Recent photos of the real place",
             "Practical visitor info: parking, bikes, directions",
+            "Location described by island landmarks",
+            "Sanibel, Captiva and mainland areas you serve, named",
         ],
         "faq": [
             ("How do we work together?", "Over video calls and email, with a private preview link. Nothing needs to happen in person."),
             ("How much does a website cost for a Sanibel business?", "It's $500 for a single-page site and $1,500 for a site with as many as five pages, and the price is locked in before I start. Booking engines and larger rental sites get a fixed quote."),
+            ("Do you do web development, or just design?", "Both. I design each site in Figma, then build it by hand and host it on Cloudflare, including contact and inquiry forms and links to your booking or rental tool."),
             ("Can you connect my rental calendar?", "Usually. Most rental and booking platforms offer a calendar or booking link that can sit on your site. I'll check yours on our first call."),
+            ("Do you have an office on Sanibel?", "No. I work with Sanibel businesses by video call, email and a private preview link, so there's no need to meet in person or wait for a slot when the island is busy."),
         ],
-        "nearby": ["fort-myers-beach-fl", "cape-coral-fl", "fort-myers-fl", "bonita-springs-fl"],
-        "services": ["small-business-website-design", "print-design", "website-care-plans"],
+        "nearby": ["captiva-fl", "fort-myers-beach-fl", "fort-myers-fl", "cape-coral-fl"],
+        "services": ["small-business-website-design", "local-seo", "website-care-plans"],
     },
     {
         "slug": "north-fort-myers-fl",
@@ -458,7 +480,7 @@ AREAS = [
 <p>People come to Captiva for sunset dinners, beach weddings, boat trips to Cabbage Key and Cayo Costa, and a slower few days than the mainland offers. They often book from far away and months ahead. A site that shows the experience in real photos, then answers the practical questions (price, dates, what's included, how to get here) is the one that gets the inquiry.</p>
 """),
             ("Help visitors with the drive", """
-<p>Getting to Captiva means the Sanibel Causeway and the full length of Sanibel first, so timing matters, especially for anything at sunset. A short \"getting here\" note with realistic drive times from the causeway, parking details and when to leave keeps guests from showing up late and unhappy.</p>
+<p>Getting to Captiva means the Sanibel Causeway and the full length of <a href="/areas/sanibel-fl/">Sanibel</a> first, so timing matters, especially for anything at sunset. A short \"getting here\" note with realistic drive times from the causeway, parking details and when to leave keeps guests from showing up late and unhappy.</p>
 <p>The island has also been through Hurricane Ian in 2022 and Milton in 2024. Recent photos and a clear line about what's open now reassure people who remember the news.</p>
 """),
             ("What that could look like", """

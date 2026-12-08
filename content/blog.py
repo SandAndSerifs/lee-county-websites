@@ -33,7 +33,7 @@ POSTS = [
 <p>Think about what a visitor asks before choosing you, then answer it on the page in plain sentences:</p>
 <ul>
 <li><strong>What exactly you do.</strong> \"Charter fishing trips out of Fort Myers Beach for up to six people\" is quotable. \"Unforgettable experiences on the water\" isn't.</li>
-<li><strong>Where you work.</strong> Name the towns and islands. If you cover Sanibel but not Pine Island, say so.</li>
+<li><strong>Where you work.</strong> Name the towns and islands. If you cover <a href="/areas/sanibel-fl/">Sanibel</a> but not Pine Island, say so.</li>
 <li><strong>When you're open, including the season.</strong> If you close Mondays in summer or open later in August, put it on the site and on Google.</li>
 <li><strong>Roughly what it costs.</strong> A starting price or a range gives the tool something concrete. \"Call for pricing\" leaves it with nothing to say.</li>
 <li><strong>Languages.</strong> If you serve customers in Spanish or Portuguese, say so, and consider real pages in those languages.</li>

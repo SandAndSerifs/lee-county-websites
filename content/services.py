@@ -348,7 +348,7 @@ SERVICES = [
 </ul>
 """),
             ("Who a care plan suits", """
-<p>Most of the Fort Myers and Cape Coral owners who ask about care plans have the same problem: the website is never urgent until it's wrong. A restaurant that changes its menu and hours twice a year, a contractor who is on job sites from dawn, a shop on Fort Myers Beach or Sanibel that lives and dies by the season. If a change sits on your list for weeks because logging in is a chore, a care plan clears that list.</p>
+<p>Most of the Fort Myers and Cape Coral owners who ask about care plans have the same problem: the website is never urgent until it's wrong. A restaurant that changes its menu and hours twice a year, a contractor who is on job sites from dawn, a shop on Fort Myers Beach or <a href="/areas/sanibel-fl/">Sanibel</a> that lives and dies by the season. If a change sits on your list for weeks because logging in is a chore, a care plan clears that list.</p>
 <p>If you like doing it yourself, you don't need one. Every site I build is set up so you can edit the things that change by season from your phone, and my <a href="/blog/seasonal-business-website-southwest-florida/">seasonal website guide</a> walks through what to update and when.</p>
 """),
             ("How a request works", """
