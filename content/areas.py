@@ -101,7 +101,7 @@ AREAS = [
         "answer": "Lee County Websites makes fixed-price websites for local businesses in Bonita Springs, Florida. A one-page site is $500 and a five-page site is $1,500, with the price set before any work begins. They're built to look polished, load fast on a phone and show up for customers searching from Bonita, Estero and the north end of Naples.",
         "sections": [
             ("Customers from both sides of the county line", """
-<p>Being in the far south of Lee County means plenty of your customers live in Collier County, just across the line. If you serve both, the site should say so: Bonita Springs, Estero and the parts of Naples you'll travel to. That one clear sentence keeps you in front of people searching from either side.</p>
+<p>Being in the far south of Lee County means plenty of your customers live in Collier County, just across the line. If you serve both, the site should say so: Bonita Springs, <a href="/areas/estero-fl/">Estero</a> and the parts of Naples you'll travel to. That one clear sentence keeps you in front of people searching from either side.</p>
 """),
             ("Polish matters here", """
 <p>Bonita has a lot of golf and gated communities, a busy wellness and medical scene, and dining and shops around the old downtown along the Imperial River. Customers compare options carefully. A clean design with good photos, clear prices or price ranges, and easy booking does a lot of the selling before anyone calls.</p>
@@ -131,24 +131,42 @@ AREAS = [
         "place": "Estero, FL",
         "hue": 230,
         "blurb": "Shopping, students and growing neighborhoods",
-        "seo_title": "Estero Web Design for Small Businesses",
-        "description": "Web design for Estero, FL small businesses: mobile-first websites from $500 for restaurants, retail, fitness, clinics and home services.",
+        "seo_title": "Estero Web Design & Development for Small Businesses",
+        "description": "Web design and development for Estero, FL small businesses: fixed-price, mobile-first websites from $500, built for Coconut Point shoppers, gated communities and winter residents.",
         "h1": "Web design for small businesses in Estero, FL",
-        "lede": "Estero is one of Lee County's younger municipalities, with big shopping destinations, a university nearby and new neighborhoods filling in around them. That mix of shoppers, students and families searches on phones, constantly.",
-        "answer": "Lee County Websites makes fixed-price websites for local businesses in Estero, Florida. A one-page site is $500 and a five-page site is $1,500, with the price set before any work begins. Every site is designed for phones first, with clear hours, location details and booking, so shoppers, students and new residents can act on the spot.",
+        "lede": "Estero is one of Lee County's younger municipalities, with big shopping destinations, a university nearby and new neighborhoods filling in around them. That mix of shoppers, students, retirees and families searches on phones, constantly.",
+        "answer": "Lee County Websites designs and builds fixed-price websites for local businesses in Estero, Florida. A one-page site is $500 and a five-page site is $1,500, with the price set before any work begins. Every site is designed for phones first, with clear hours, location details and booking, so shoppers, winter residents and new families in Estero can act on the spot.",
         "sections": [
+            ("Who's searching in Estero", """
+<p>The Village of Estero only became a town at the end of 2014, and it still feels new in places. The village counts about 35 gated communities across roughly 20 square miles, and its population climbs by thousands every winter as seasonal residents come back. Its own figures put the median age at over 60.</p>
+<p>That shapes the website. Plenty of Estero customers are retirees reading on a tablet or a phone with the text turned up. Large, plain type, a phone number they can tap, and hours that are easy to find matter more here than clever animation. Seasonal hours should be simple to change, so the site is right in November and still right in May.</p>
+"""),
             ("Where people already go", """
-<p>Coconut Point, Miromar Outlets and Hertz Arena pull in crowds from across the region, and Florida Gulf Coast University brings students and staff close by. If you're near one of those, say so, because it's how people find their way to you. \"Two minutes from Coconut Point\" is more useful to a visitor than a street address they don't recognize.</p>
+<p>Coconut Point, Miromar Outlets and Hertz Arena pull in crowds from across the region, and Florida Gulf Coast University and Southwest Florida International Airport sit right next door. If you're near one of those, say so, because it's how people find their way to you. \"Two minutes from Coconut Point\" is more useful to a visitor than a street address they don't recognize.</p>
+<p>Restaurants and bars near Hertz Arena can plan around Florida Everblades game nights, with hours and specials on the site before the puck drops. Kayak, paddleboard and nature tour businesses can point people to the Estero River and Koreshan State Park, two of the places visitors already look up.</p>
 """),
             ("Families settling in", """
 <p>A lot of Estero's newer neighborhoods are full of families looking for dentists, pediatricians, tutors, gyms, cleaners and lawn care for the first time. They read reviews and websites closely. Pages that explain how a first visit works, what it costs and how to book give them the confidence to pick you.</p>
 """),
+            ("Word of mouth in gated communities", """
+<p>Inside a gated community, a lot of work comes from a neighbor's recommendation or a mention in the community newsletter. The next step is almost always a quick look online. If that search turns up an outdated site or nothing at all, the recommendation goes cold. A site that confirms who you are, what you do, the communities and roads you cover, and how to reach you closes that gap.</p>
+<p>For home services like pool care, pest control, screen repair, cleaning and handyman work, it helps to say plainly that you're used to gate access, HOA rules and residents who are away for the summer.</p>
+"""),
+            ("Estero, Fort Myers or Bonita? Name them all", """
+<p>Estero's borders don't match how people talk about it. Florida Gulf Coast University, right next to the village, has a Fort Myers mailing address, and many customers simply think of the area as \"south Fort Myers\" or \"near Bonita\". A site that names Estero, <a href="/areas/san-carlos-park-fl/">San Carlos Park</a>, <a href="/areas/bonita-springs-fl/">Bonita Springs</a> and south Fort Myers covers all of those searches. Matching that wording on your Google Business Profile is a big part of <a href="/services/local-seo/">local SEO in Lee County</a>.</p>
+"""),
             ("What that could look like", """
 <p>Imagine a boutique fitness studio near Estero Parkway. The site would put the class schedule right up front, offer a first class free with a short sign-up form, and have a page that explains what to expect for complete beginners. The Google Business Profile would match the class times and link straight to sign-up.</p>
+<p>Or picture a pool and screen enclosure company working the gated communities off Corkscrew Road and Three Oaks Parkway. Its home page would list the communities and areas it serves, show photos of real jobs, and offer a short request form with a spot for a photo of the problem. A page for seasonal residents would explain how service works while they're up north.</p>
+"""),
+            ("How an Estero project works", """
+<p>It starts with a free 20-minute video call about your business. You get one written price, then follow the build on a private preview link. I design every site in Figma and write it by hand, so there's no page builder to keep patched. After launch, a <a href="/services/website-care-plans/">website care plan</a> can keep hours, menus and photos current through the season. Prices are all on the <a href="/pricing/">pricing page</a>.</p>
 """),
         ],
         "checklist": [
+            "Large, readable text and tap-to-call",
             "Location described by nearby landmarks",
+            "Communities and areas you serve, named",
             "First visit or first class explained",
             "Schedule, menu or hours up front",
             "Simple online booking or sign-up",
@@ -157,9 +175,11 @@ AREAS = [
         "faq": [
             ("How do we work together?", "Video calls and email, plus a private preview link where you can watch the site take shape. Expect an answer from me within one business day."),
             ("How much does a website cost in Estero?", "It's $500 for a single-page site and $1,500 for a site with as many as five pages, and the price is locked in before I start."),
+            ("Do you do web development, or just design?", "Both. I design each site in Figma, then build it by hand and host it on Cloudflare, including contact and quote forms and links to your booking tool."),
+            ("Do you have an office in Estero?", "No. I work with Estero businesses by video call, email and a private preview link, so there's no need to meet in person."),
             ("Can you add a class schedule or menu I can update myself?", "Yes. I set up anything that changes often so you can edit it without calling me."),
         ],
-        "nearby": ["bonita-springs-fl", "fort-myers-fl", "fort-myers-beach-fl", "lehigh-acres-fl"],
+        "nearby": ["bonita-springs-fl", "san-carlos-park-fl", "fort-myers-fl", "fort-myers-beach-fl"],
         "services": ["small-business-website-design", "local-seo", "website-care-plans"],
     },
     {
@@ -367,7 +387,7 @@ AREAS = [
 <p>Between US 41 and I-75, the Alico Road corridor is full of commercial and industrial parks. Cabinet makers, sign shops, pool suppliers, auto and boat repair and contractors work out of units there. Customers rarely walk in, so the website is their first look. Clear photos of finished work, the towns you cover and a quote form that takes photos do most of the selling.</p>
 """),
             ("What that could look like", """
-<p>Imagine a custom cabinet and countertop shop in a unit off Alico Road. The home page would lead with a kitchen they built, the areas they install in (San Carlos Park, Estero, Bonita Springs, Fort Myers), and a request form that asks for room measurements and a photo. A gallery page groups jobs by room, and a short page explains how long a typical job takes from measure to install.</p>
+<p>Imagine a custom cabinet and countertop shop in a unit off Alico Road. The home page would lead with a kitchen they built, the areas they install in (San Carlos Park, <a href="/areas/estero-fl/">Estero</a>, Bonita Springs, Fort Myers), and a request form that asks for room measurements and a photo. A gallery page groups jobs by room, and a short page explains how long a typical job takes from measure to install.</p>
 """),
         ],
         "checklist": [

@@ -138,7 +138,7 @@ SERVICES = [
 """),
             ("Pages for the places you work", """
 <p>A roofer based in Fort Myers who also works in Lehigh Acres and Bonita Springs needs the site to say so clearly. Where it makes sense I write a short page for each main service and each town you cover, with something specific to that place on every one. Copy and paste pages with only the town name swapped don't help, and Google has said as much.</p>
-<p>You can see the approach on this site: each of my <a href="/areas/">Lee County town pages</a>, like <a href="/areas/cape-coral-fl/">Cape Coral</a> and <a href="/areas/lehigh-acres-fl/">Lehigh Acres</a>, talks about how people in that town search and what a business there needs. Town and service pages are part of the <a href="/pricing/">Business package</a>.</p>
+<p>You can see the approach on this site: each of my <a href="/areas/">Lee County town pages</a>, like <a href="/areas/cape-coral-fl/">Cape Coral</a>, <a href="/areas/estero-fl/">Estero</a> and <a href="/areas/lehigh-acres-fl/">Lehigh Acres</a>, talks about how people in that town search and what a business there needs. Town and service pages are part of the <a href="/pricing/">Business package</a>.</p>
 """),
             ("Being the answer in AI search", """
 <p>More people now ask ChatGPT, Gemini or Google's AI answers which business to call. Those tools lean on the same signals: a clear statement of what you do and where, structured data, consistent details across the web and real reviews. I write each page so the first lines answer the question a customer would ask, which is also what AI tools quote. The details are on my <a href="/services/ai-search-visibility/">AI search visibility</a> page.</p>
