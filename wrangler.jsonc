@@ -19,5 +19,13 @@
     // Sends from the sandandserifs.com domain, which is already verified in Resend.
     "CONTACT_TO": "info@sandandserifs.com",
     "CONTACT_FROM": "Lee County Websites <hello@sandandserifs.com>"
+  },
+  // Branch preview builds (npx wrangler preview) need their own vars. Previews have no
+  // RESEND_API_KEY secret, so their contact form shows the email fallback and sends nothing.
+  "previews": {
+    "vars": {
+      "CONTACT_TO": "info@sandandserifs.com",
+      "CONTACT_FROM": "Lee County Websites <hello@sandandserifs.com>"
+    }
   }
 }
